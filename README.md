@@ -37,8 +37,8 @@
 
 ## 📊 GitHub 统计
 
-![dcdc4747's GitHub stats](https://github-readme-stats.vercel.app/api?username=dcdc4747&show_icons=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dcdc4747&layout=compact)
+![dcdc4747's GitHub stats](https://github-stats-extended.vercel.app/api?username=dcdc4747&show_icons=true)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=dcdc4747&layout=compact)
 
 ---
 
